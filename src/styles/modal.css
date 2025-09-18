@@ -1,0 +1,10 @@
+.modal-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.55);display:grid;place-items:center;z-index:50}
+.modal-card{width:min(480px,92vw);background:#0b1220; border:1px solid rgba(148,163,184,.25); border-radius:16px; padding:16px; color:#e5e7eb; box-shadow:0 20px 80px rgba(0,0,0,.4)}
+.modal-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.modal-x{background:transparent;border:0;color:#9aa5b1;cursor:pointer;font-size:18px}
+.modal-form{display:grid;gap:12px}
+.modal-form input, .modal-form textarea{width:100%;padding:10px 12px;border-radius:10px;border:1px solid rgba(148,163,184,.25);background:#0b1220;color:#e5e7eb}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.modal-primary{margin-top:6px;padding:10px 14px;border-radius:10px;background:linear-gradient(135deg,#6366f1,#8b5cf6);color:#fff;border:0;cursor:pointer;box-shadow:0 10px 30px rgba(99,102,241,.35)}
+.modal-error{padding:10px;border-radius:10px;border:1px solid rgba(239,68,68,.35);background:rgba(239,68,68,.12);color:#fecaca}
+.modal-hint{color:#94a3b8;font-size:.85rem;margin-top:10px}
